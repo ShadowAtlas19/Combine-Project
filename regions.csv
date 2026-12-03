@@ -1,0 +1,109 @@
+region,kind,year,accidents,fatalities
+Andhra Pradesh,State,2021,21556,8186
+Andhra Pradesh,State,2022,21249,8293
+Andhra Pradesh,State,2023,19949,8137
+Arunachal Pradesh,State,2021,283,157
+Arunachal Pradesh,State,2022,227,148
+Arunachal Pradesh,State,2023,287,145
+Assam,State,2021,7411,3036
+Assam,State,2022,7023,2994
+Assam,State,2023,7421,3296
+Bihar,State,2021,9553,7660
+Bihar,State,2022,10801,8898
+Bihar,State,2023,11014,8873
+Chhattisgarh,State,2021,12375,5371
+Chhattisgarh,State,2022,13279,5834
+Chhattisgarh,State,2023,13468,6166
+Goa,State,2021,2849,226
+Goa,State,2022,3011,271
+Goa,State,2023,2846,290
+Gujarat,State,2021,15186,7452
+Gujarat,State,2022,15751,7618
+Gujarat,State,2023,16349,7854
+Haryana,State,2021,9933,4706
+Haryana,State,2022,10429,4915
+Haryana,State,2023,10463,4968
+Himachal Pradesh,State,2021,2404,1052
+Himachal Pradesh,State,2022,2597,1032
+Himachal Pradesh,State,2023,2253,889
+Jharkhand,State,2021,4728,3513
+Jharkhand,State,2022,5175,3898
+Jharkhand,State,2023,5315,4173
+Karnataka,State,2021,34647,10038
+Karnataka,State,2022,39762,11702
+Karnataka,State,2023,43440,12321
+Kerala,State,2021,33296,3429
+Kerala,State,2022,43910,4317
+Kerala,State,2023,48091,4080
+Madhya Pradesh,State,2021,48877,12057
+Madhya Pradesh,State,2022,54432,13427
+Madhya Pradesh,State,2023,55327,13798
+Maharashtra,State,2021,29477,13528
+Maharashtra,State,2022,33383,15224
+Maharashtra,State,2023,35243,15366
+Manipur,State,2021,366,110
+Manipur,State,2022,508,127
+Manipur,State,2023,398,73
+Meghalaya,State,2021,245,187
+Meghalaya,State,2022,246,162
+Meghalaya,State,2023,223,168
+Mizoram,State,2021,69,56
+Mizoram,State,2022,133,113
+Mizoram,State,2023,106,96
+Nagaland,State,2021,746,55
+Nagaland,State,2022,489,73
+Nagaland,State,2023,303,86
+Odisha,State,2021,10983,5081
+Odisha,State,2022,11663,5467
+Odisha,State,2023,11992,5739
+Punjab,State,2021,5871,4589
+Punjab,State,2022,6138,4756
+Punjab,State,2023,6269,4829
+Rajasthan,State,2021,20951,10043
+Rajasthan,State,2022,23614,11104
+Rajasthan,State,2023,24694,11762
+Sikkim,State,2021,155,56
+Sikkim,State,2022,211,92
+Sikkim,State,2023,182,57
+Tamil Nadu,State,2021,55682,15384
+Tamil Nadu,State,2022,64105,17884
+Tamil Nadu,State,2023,67213,18347
+Telangana,State,2021,21315,7557
+Telangana,State,2022,21619,7559
+Telangana,State,2023,22903,7660
+Tripura,State,2021,479,194
+Tripura,State,2022,575,241
+Tripura,State,2023,577,261
+Uttarakhand,State,2021,1405,820
+Uttarakhand,State,2022,1674,1042
+Uttarakhand,State,2023,1691,1054
+Uttar Pradesh,State,2021,37729,21227
+Uttar Pradesh,State,2022,41746,22595
+Uttar Pradesh,State,2023,44534,23652
+West Bengal,State,2021,11937,5800
+West Bengal,State,2022,13686,6002
+West Bengal,State,2023,13795,6027
+Andaman & Nicobar Islands,Union territory,2021,115,20
+Andaman & Nicobar Islands,Union territory,2022,141,19
+Andaman & Nicobar Islands,Union territory,2023,143,24
+Chandigarh,Union territory,2021,208,96
+Chandigarh,Union territory,2022,237,83
+Chandigarh,Union territory,2023,182,67
+Dadra and Nagar Haveli and Daman and Diu,Union territory,2021,140,76
+Dadra and Nagar Haveli and Daman and Diu,Union territory,2022,196,90
+Dadra and Nagar Haveli and Daman and Diu,Union territory,2023,182,74
+Delhi,Union territory,2021,4720,1239
+Delhi,Union territory,2022,5652,1461
+Delhi,Union territory,2023,5834,1457
+Jammu and Kashmir,Union territory,2021,5452,774
+Jammu and Kashmir,Union territory,2022,6092,805
+Jammu and Kashmir,Union territory,2023,6298,893
+Ladakh,Union territory,2021,236,56
+Ladakh,Union territory,2022,374,62
+Ladakh,Union territory,2023,289,59
+Lakshadweep,Union territory,2021,4,1
+Lakshadweep,Union territory,2022,3,2
+Lakshadweep,Union territory,2023,1,0
+Puducherry,Union territory,2021,1049,140
+Puducherry,Union territory,2022,1181,181
+Puducherry,Union territory,2023,1308,149
